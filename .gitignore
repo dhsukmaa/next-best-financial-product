@@ -1,0 +1,6 @@
+# Dataset & Large Files
+*.csv
+*.zip
+data/
+*.pkl
+*.model
