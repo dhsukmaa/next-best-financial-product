@@ -52,4 +52,4 @@ The model was evaluated on its ability to rank relevant products at the top of t
 ## 📂 Project Structure
 * `notebooks/`: EDA, Feature Engineering, and Model Stacking experiments.
 * `src/`: Core scripts for pipeline automation.
-* `results/`: Performance metrics and evaluation dashboards.
+* `results/`: Performance metrics and evaluation.
